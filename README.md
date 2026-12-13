@@ -1,5 +1,9 @@
 # Aurora Reel — Night Fishing on the Frozen Fjord
 
+[![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/smarttochoice/best-fishing-game-20261213-1200/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/smarttochoice/best-fishing-game-20261213-1200/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+
 An original, complete fishing game in a single static HTML file
 (`game/index.html`, Canvas 2D, no network, no libraries). You fish one
 polar night from a lantern-lit boat under the aurora borealis.
